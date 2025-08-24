@@ -1,0 +1,8 @@
+{
+	"BuildId": "3747080",
+	"Modules": 
+	{
+		"NiagaraSimCaching": "UnrealEditor-NiagaraSimCaching.dll",
+		"NiagaraSimCachingEditor": "UnrealEditor-NiagaraSimCachingEditor.dll"
+	}
+}

@@ -1,0 +1,11 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-NiagaraSimCachingEditor.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Plugins\FX\NiagaraSimCaching\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraSimCachingEditor\Module.NiagaraSimCachingEditor.cpp.obj"
+"..\Plugins\FX\NiagaraSimCaching\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraSimCachingEditor\Default.rc2.res"
+/OUT:"..\Plugins\FX\NiagaraSimCaching\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraSimCachingEditor\UnrealEditor-NiagaraSimCachingEditor.lib"

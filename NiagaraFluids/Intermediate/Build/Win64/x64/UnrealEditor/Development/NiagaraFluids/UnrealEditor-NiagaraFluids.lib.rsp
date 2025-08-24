@@ -1,0 +1,11 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-NiagaraFluids.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Plugins\FX\NiagaraFluids\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraFluids\Module.NiagaraFluids.cpp.obj"
+"..\Plugins\FX\NiagaraFluids\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraFluids\Default.rc2.res"
+/OUT:"..\Plugins\FX\NiagaraFluids\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraFluids\UnrealEditor-NiagaraFluids.lib"

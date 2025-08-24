@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.NiagaraMRQ.cpp.obj": [
+			"NiagaraDataInterfaceMRQ.gen.cpp.obj",
+			"NiagaraMRQ.init.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"NiagaraDataInterfaceMRQ.cpp.obj",
+			"NiagaraMRQModule.cpp.obj"
+		]
+	}
+}

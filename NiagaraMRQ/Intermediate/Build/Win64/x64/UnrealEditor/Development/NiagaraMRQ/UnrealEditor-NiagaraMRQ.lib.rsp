@@ -1,0 +1,11 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-NiagaraMRQ.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Plugins\FX\NiagaraMRQ\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraMRQ\Module.NiagaraMRQ.cpp.obj"
+"..\Plugins\FX\NiagaraMRQ\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraMRQ\Default.rc2.res"
+/OUT:"..\Plugins\FX\NiagaraMRQ\Intermediate\Build\Win64\x64\UnrealEditor\Development\NiagaraMRQ\UnrealEditor-NiagaraMRQ.lib"

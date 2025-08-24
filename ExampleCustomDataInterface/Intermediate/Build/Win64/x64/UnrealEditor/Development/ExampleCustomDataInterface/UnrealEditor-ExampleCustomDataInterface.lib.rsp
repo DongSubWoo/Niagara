@@ -1,0 +1,11 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ExampleCustomDataInterface.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"..\Plugins\FX\ExampleCustomDataInterface\Intermediate\Build\Win64\x64\UnrealEditor\Development\ExampleCustomDataInterface\Module.ExampleCustomDataInterface.cpp.obj"
+"..\Plugins\FX\ExampleCustomDataInterface\Intermediate\Build\Win64\x64\UnrealEditor\Development\ExampleCustomDataInterface\Default.rc2.res"
+/OUT:"..\Plugins\FX\ExampleCustomDataInterface\Intermediate\Build\Win64\x64\UnrealEditor\Development\ExampleCustomDataInterface\UnrealEditor-ExampleCustomDataInterface.lib"
